@@ -10,11 +10,26 @@ and enable the SPI interface
 
 Edit the config.txt with `sudo nano /boot/config.txt`<br>
 
-`dtoverlay=mcp2515-can0,oscillator=8000000,interrupt=12`<br>
+`dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=12`<br>
 `dtoverlay=spi-bcm2835-overlay`<br>
 
+**IMPORTANT**<br>
+If you hava a can-module with e.g 8000000hz or 8Mhz you must double the value.<br>
+So if you have 32Mhz, set  the oscillator to 64Mhz -> 64000000hz
+_reboot_
 
 **IMPORTANT**<br>
 if you have a MCP2515 from china, you must cut the 5v trace from the MCP2515.
 <img src="https://github.com/Domepo/SmartDesk/blob/master/img/RaspberryMCP2515%20close.jpeg" width="400" height="400" />
 <img src="https://github.com/Domepo/SmartDesk/blob/master/img/Raspberry%20MCP2515.jpeg" width="400" height="400" />
+
+### Install
+ `sudo apt-get install can-utils`<br>
+**reboot**
+
+### Setup the bitrate
+`sudo ip link set can0 up type can bitrate 125000`<br>
+
+### Recive something
+`candump can0`
+
