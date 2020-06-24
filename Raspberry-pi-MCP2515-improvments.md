@@ -15,7 +15,7 @@ Edit the config.txt with `sudo nano /boot/config.txt`<br>
 
 **IMPORTANT**<br>
 If you hava a can-module with e.g 8000000hz or 8Mhz you must double the value.<br>
-So if you have 32Mhz, set  the oscillator to 64Mhz -> 64000000hz
+So if you have 32Mhz, set  the oscillator to 64Mhz -> 64000000hz<br>
 _reboot_
 
 **IMPORTANT**<br>
@@ -25,7 +25,7 @@ if you have a MCP2515 from china, you must cut the 5v trace from the MCP2515.
 
 ### Install
  `sudo apt-get install can-utils`<br>
-**reboot**
+_reboot_
 
 ### Setup the bitrate
 `sudo ip link set can0 up type can bitrate 125000`<br>
