@@ -17,3 +17,4 @@ Edit the config.txt with `sudo nano /boot/config.txt`<br>
 **IMPORTANT**<br>
 if you have a MCP2515 from china, you must cut the 5v trace from the MCP2515.
 ![MCP2515 Raspberry pi 5v cut](https://github.com/Domepo/SmartDesk/blob/master/img/RaspberryMCP2515%20close.jpeg = 250x250)
+<img src="https://github.com/Domepo/SmartDesk/blob/master/img/RaspberryMCP2515%20close.jpeg" width="200" height="400" />
