@@ -33,3 +33,5 @@ _reboot_
 ### Recive something
 `candump can0`
 
+### Thanks to saper_2
+[nice boy](https://www.raspberrypi.org/forums/viewtopic.php?t=141052)
