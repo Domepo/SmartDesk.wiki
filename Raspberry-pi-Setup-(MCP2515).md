@@ -28,7 +28,7 @@ if you have a MCP2515 from china, you must cut the 5v trace from the MCP2515.
 _reboot_
 
 ### Setup the bitrate
-`sudo ip link set can0 up type can bitrate 125000`<br>
+`sudo ip link set can0 up type can bitrate 500000`<br>
 
 ### Recive something
 `candump can0`
