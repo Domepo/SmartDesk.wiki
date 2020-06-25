@@ -33,5 +33,20 @@ _reboot_
 ### Recive something
 > `candump can0`
 
+### Autosave
+Everytime you reboot your raspberry, you are forced to configure it again.<br>
+
+Type:<br>
+
+`sudo nano /etc/network/interfaces`<br>
+
+and paste following code under the existing code:
+
+```bash
+allow-hotplug can0
+iface can0 can static
+    bitrate 500000
+```
+
 ### Thanks to saper_2
 [nice boy](https://www.raspberrypi.org/forums/viewtopic.php?t=141052)
