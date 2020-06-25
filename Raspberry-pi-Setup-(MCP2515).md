@@ -1,17 +1,17 @@
 # Setup up your Raspi
 ### Update
-`sudo apt-get update`<br>
-`sudo apt-get upgrade`
+> `sudo apt-get update`<br>
+> `sudo apt-get upgrade`
 
 ### Turn the SPI interface on
 Go to the Raspberry pi config window <br>
-`sudo raspi-config` <br>
+> `sudo raspi-config` <br>
 and enable the SPI interface
 
 Edit the config.txt with `sudo nano /boot/config.txt`<br>
 
-`dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=12`<br>
-`dtoverlay=spi-bcm2835-overlay`<br>
+> `dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=12`<br>
+> `dtoverlay=spi-bcm2835-overlay`<br>
 
 **IMPORTANT**<br>
 If you hava a can-module with e.g 8000000hz or 8Mhz you must double the value.<br>
@@ -24,14 +24,14 @@ if you have a MCP2515 from china, you must cut the 5v trace from the MCP2515.
 <img src="https://github.com/Domepo/SmartDesk/blob/master/img/Raspberry%20MCP2515.jpeg" width="400" height="400" />
 
 ### Install
- `sudo apt-get install can-utils`<br>
+>  `sudo apt-get install can-utils`<br>
 _reboot_
 
 ### Setup the bitrate
-`sudo ip link set can0 up type can bitrate 500000`<br>
+> `sudo ip link set can0 up type can bitrate 500000`<br>
 
 ### Recive something
-`candump can0`
+> `candump can0`
 
 ### Thanks to saper_2
 [nice boy](https://www.raspberrypi.org/forums/viewtopic.php?t=141052)
