@@ -1,13 +1,14 @@
 # Code
 Create a test file<br>
 
-`sudo nano test.js`<br>
+> `sudo nano test.js`<br>
 or<br>
-`sudo touch test.js`<br>
+> `sudo touch test.js`<br>
 
 for test purpose you can paste follwing script:<br>
 
-```javascriptvar can = require('socketcan');
+```javascript 
+var can = require('socketcan');
 //our canbus is the can0
 var channel = can.createRawChannel("can0", true);
 
